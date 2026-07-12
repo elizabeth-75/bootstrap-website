@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ice Cream</title>
+  <!-- bootstarp -->
+  <!-- css -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- js -->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <!-- font asw -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- favicon -->
+     <link rel="icon" type="image/png" href="https://tse2.mm.bing.net/th/id/OIP.favopAjV16tXOcghKBADiAHaHa?r=0&pid=Api&P=0&h=180">
+  <!-- aos animation -->
+   <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Dancing+Script:wght@400..700&family=Homemade+Apple&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mrs+Sheppards&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+NZ:wght@100..400&family=Roboto+Slab:wght@100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg  bg-info text-white   sticky-top"  style="--bs-bg-opacity: .5;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img height="80px" width="100px"  src="https://static.vecteezy.com/system/resources/previews/011/156/080/original/minimalist-ice-cream-logo-template-in-the-waffle-cone-ice-cream-icon-hand-drawn-style-illustration-for-sticker-and-t-shirt-design-free-vector.jpg" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#hm"><strong>Home</strong></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#content"><strong>Flavour</strong></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about"><strong>About</strong></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#footer"><strong>Contact Us</strong></a>
+        </li>
+        
+      </ul>
+      <!-- Button trigger modal -->
+<button type="button" class="btn " data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+ <i class="fa-regular fa-circle-user" style="color: rgb(20, 23, 23);font-size: larger;"></i>
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Profile </h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          
+        <form class="row g-3 needs-validation" novalidate>
+  <div class="col-md-4 position-relative">
+    <label for="validationTooltip01" class="form-label">First name</label>
+    <input type="text" class="form-control" id="validationTooltip01" value="Mark" required>
+    <div class="valid-tooltip">
+      Looks good!
+    </div>
+  </div>
+  <div class="col-md-4 position-relative">
+    <label for="validationTooltip02" class="form-label">Last name</label>
+    <input type="text" class="form-control" id="validationTooltip02" value="Otto" required>
+    <div class="valid-tooltip">
+      Looks good!
+    </div>
+  </div>
+ 
+  <div class="col-md-6 position-relative">
+    <label for="validationTooltip03" class="form-label">City</label>
+    <input type="text" class="form-control" id="validationTooltip03" required>
+    <div class="invalid-tooltip">
+      Please provide a valid city.
+    </div>
+  </div>
+  <div class="col-md-3 position-relative">
+    <label for="validationTooltip04" class="form-label">State</label>
+    <select class="form-select" id="validationTooltip04" required>
+      <option selected disabled value="">Choose...</option>
+      <option>...</option>
+    </select>
+    <div class="invalid-tooltip">
+      Please select a valid state.
+    </div>
+  </div>
+
+</form>
+
+      </div>
+      <div class="modal-footer text-center">
+        <button type="button" class="btn btn-primary">Register</button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <button type="button" class="btn " data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+ <i class="fa-solid fa-cart-arrow-down" style="color: rgb(23, 24, 24);font-size: larger;"></i>
+</button>
+</nav>
+
+<!-- home -->
+ <section id="hm">
+    <div class="overflow-hidden text-center bg-info text-white "  style="--bs-bg-opacity: .5;">
+  <div class="row gx-5">
+    <div class="col">
+      <div class="p-5"> <br><h1 style="font-family: Dancing Script, cursive;">The Coolest Treat in Town</h1><br>
+Indulge in rich, creamy ice cream made with fresh ingredients and exciting flavors. Whether you love classic vanilla, rich chocolate, or fruity favorites, every scoop is crafted to make your day sweeter.</div>
+    </div>
+    <div class="col">
+      <div class="p-3"><img width="400px" height="350px" src="https://tse4.mm.bing.net/th?id=OIF.WDxe%2fYFYUepxtjRRMPjDNw&r=0&pid=Api&P=0&h=180" alt=""></div>
+    </div>
+  </div>
+</div>
+
+ </section><br>
+
+<!-- content-->
+<section id="content">
+    <h3 class="text-center">Classic Flavors</h3>
+<div class="row p-5 ">
+ <div class="  col-sm-3 ms-5  ">
+      <div class="card p-3 border border-2 border-danger-subtle " style="width: 18rem;">
+  <img src="https://img.freepik.com/premium-photo/bowl-vanilla-ice-cream-with-white-background_662214-126553.jpg?w=2000" class="card-img-top" alt="..." width="80px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Vanilla Delight</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary ">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://img.freepik.com/premium-psd/bowl-ice-cream-with-bowl-ice-cream_410516-202094.jpg?w=2000" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Strawberry Bliss</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://thumbs.dreamstime.com/b/delicious-chocolate-ice-cream-scoop-bowl-ai-generated-350206164.jpg" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Rich Chocolate</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+</div>
+
+ <h3 class="text-center">Premium Flavors</h3>
+<div class="row p-5 ">
+ 
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://www.instacart.com/image-server/1200x1200/www.instacart.com/assets/domains/product-image/file/large_aac6f550-5534-46e2-8936-9fe6a8b554d0.jpg" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Salted Caramel Cruchy</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://www.instacart.com/image-server/1200x1200/www.instacart.com/assets/domains/product-image/file/large_98c8b485-f1f1-4e30-896e-64bbcc46266c.jpg" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Vanilla Trilogy</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://tse4.mm.bing.net/th/id/OIP.HVtKmshZ-GfvHz_r9fwIogHaHa?r=0&pid=Api&P=0&h=180" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Cookie Jar</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+</div>
+ <h3 class="text-center"> Cone Ice Cream</h3>
+<div class="row p-5 ">
+ 
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.udDUyJ0e7YpZSFher_s4UgHaHa?r=0&pid=Api&P=0&h=180" class="card-img-top" alt="..." width="30px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Strawberry Bliss Cone</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary  ">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://static.vecteezy.com/system/resources/previews/056/587/276/large_2x/delicious-mango-ice-cream-cone-isolated-on-white-background-photo.jpg" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Mango Magic Cone</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+ <div class="col-sm-3 ms-5">
+      <div class="card p-3 border border-2 border-danger-subtle" style="width: 18rem;">
+  <img src="https://kfcmenuu.co.za/wp-content/uploads/2025/12/Ice-Cream-Cone.279Z.webp" class="card-img-top" alt="..." width="100px" height="130px">
+  <div class="card-body">
+    <h5 class="card-title text-center">Classic Vanilla Cone</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Buy Now</a>
+  </div>
+</div>
+ </div>
+
+</div>
+
+</section>
+
+<!-- about -->
+ <section id="about">
+
+   <div class="row p-5 text-center text-white bg-info p-2" style="--bs-bg-opacity: .5;">
+      <h1 >About Us</h1> 
+
+<p>At Sweet Scoops, we believe every scoop should bring happiness. Our ice creams are made with fresh, high-quality ingredients to create rich, creamy, and unforgettable flavors. From timeless classics like Vanilla and Chocolate to exciting fruit and seasonal specials, we have something for every ice cream lover.</p> 
+<p>Whether you're celebrating a special occasion, spending time with family, or simply treating yourself, we're here to make every moment sweeter. Our passion for quality, freshness, and great taste is reflected in every scoop we serve.
+</p>
+
+<p>Why Choose Us? <br>
+ <div class="container py-5 bg-white  text-dark rounded-5">
+<div class="row text-center">
+
+<div class="col-md-4">
+<i class="fa-solid fa-ice-cream" style="color: pink;font-size: xx-large;"></i>
+<h4>Fresh Ingredients</h4>
+<p>Made daily using premium milk and fruits.</p>
+</div>
+
+<div class="col-md-4">
+<i class="fa-regular fa-heart" style="color: pink;font-size: xx-large;"></i>
+<h4>Made with Love</h4>
+<p>Every scoop is prepared with care and passion.</p>
+</div>
+
+<div class="col-md-4">
+<!-- <i class="fa-solid fa-truck-fast" style="color: rgb(116, 192, 252);font-size: xx-large;"></i> -->
+<i class="fa-solid fa-truck-fast" style="color:pink;font-size: xx-large;"></i>
+<h4>Fast Delivery</h4>
+<p>Fresh ice cream delivered to your doorstep.</p>
+</div>
+
+</div>
+</div>
+
+<p>Our Promise: <br>
+To serve delicious, high-quality ice cream that creates smiles, sweet memories, and moments of joy with every scoop</p>
+   </div>
+ </section>
+
+<br>
+ <!-- Footer -->
+<footer class="text-center text-lg-start  bg-danger-subtle text-danger-emphasis" id="footer" >
+  <!-- Section: Social media -->
+  <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+    <!-- Left -->
+    <div class="me-5 d-none d-lg-block">
+      <span>Get connected with us on social networks:</span>
+    </div>
+    <!-- Left -->
+
+    <!-- Right -->
+    <div>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-twitter"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-google"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="" class="me-4 text-reset">
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <!-- Right -->
+  </section>
+  <!-- Section: Social media -->
+
+  <!-- Section: Links  -->
+  <section class="">
+    <div class="container text-center text-md-start mt-5">
+      <!-- Grid row -->
+      <div class="row mt-3">
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+          <!-- Content -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            <i class="fas fa-gem me-3"></i>Ice cream 
+          </h6>
+          <p>
+            Here you can use rows and columns to organize your footer content. Lorem ipsum
+            dolor sit amet, consectetur adipisicing elit.
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Products
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Angular</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">React</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Vue</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Laravel</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">
+            Useful links
+          </h6>
+          <p>
+            <a href="#!" class="text-reset">Pricing</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Settings</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Orders</a>
+          </p>
+          <p>
+            <a href="#!" class="text-reset">Help</a>
+          </p>
+        </div>
+        <!-- Grid column -->
+
+        <!-- Grid column -->
+        <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+          <!-- Links -->
+          <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+          <p><i class="fas fa-home me-3"></i> New York, NY 10012, US</p>
+          <p>
+            <i class="fas fa-envelope me-3"></i>
+            info@example.com
+          </p>
+          <p><i class="fas fa-phone me-3"></i> + 01 234 567 88</p>
+          <p><i class="fas fa-print me-3"></i> + 01 234 567 89</p>
+        </div>
+        <!-- Grid column -->
+      </div>
+      <!-- Grid row -->
+    </div>
+  </section>
+  <!-- Section: Links  -->
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="https://mdbootstrap.com/">icecreamshop@gmail.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
+</body>
+</html>
